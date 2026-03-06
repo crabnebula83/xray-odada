@@ -1,0 +1,27 @@
+axes.titlesize : 24
+axes.labelsize : 28
+lines.linewidth : 2
+figure.figsize: 13, 10
+lines.markersize : 10
+xtick.labelsize : 18
+ytick.labelsize : 18
+xtick.direction: in
+ytick.direction: in
+xtick.top: True
+ytick.right: True
+xtick.minor.visible: True
+ytick.minor.visible: True
+xtick.major.top: True
+xtick.minor.top: True
+ytick.major.right: True
+ytick.minor.right: True
+xtick.major.width: 1.0
+xtick.major.size: 20
+xtick.minor.width: 1.0
+xtick.minor.size: 10
+ytick.major.width: 1.0
+ytick.major.size: 20
+ytick.minor.width: 1.0
+ytick.minor.size: 10
+
+
